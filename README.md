@@ -1,8 +1,8 @@
-# Top 18 AI Text to Video Generators Ranked in 2025 (Latest Compilation)
+# Top 19 AI Text to Video Generators Ranked in 2025 (Latest Compilation)
 
 Spinning up videos used to mean juggling cameras, scripts, editors, and production timelines that stretched on forever. Now? You type a few sentences, and an AI narrator walks you through a polished explainer before your coffee gets cold. The barrier between "I have an idea" and "Here's a shareable video" has basically evaporated.
 
-Whether you're trying to turn blog posts into bite-sized clips, test product demos without hiring a crew, or localize training materials across twelve languages by lunchtime, the right text-to-video tool becomes your secret weapon. Below, you'll find eighteen platforms that handle everything from avatar-led presentations to automated B-roll insertion—each one ranked by how effectively it solves real production headaches while keeping your budget and sanity intact.
+Whether you're trying to turn blog posts into bite-sized clips, test product demos without hiring a crew, or localize training materials across twelve languages by lunchtime, the right text-to-video tool becomes your secret weapon. Below, you'll find nineteen platforms that handle everything from avatar-led presentations to automated B-roll insertion—each one ranked by how effectively it solves real production headaches while keeping your budget and sanity intact.
 
 ***
 
@@ -120,6 +120,14 @@ Runway ML blends video generation with advanced editing tools, letting you creat
 Recent updates introduced Aleph, a chat-based editor where you type instructions like "add rain to this outdoor scene" or "change the character's outfit to a black t-shirt," and the AI processes your request in minutes. You can also generate new camera angles, remove backgrounds, or apply style filters that transform footage into anime or cinematic aesthetics.
 
 Filmmakers experiment with creative effects without needing After Effects expertise, marketers produce eye-catching ad variations, and content creators generate unique B-roll. Runway offers limited free credits monthly, with paid plans starting around $15 providing more processing time and higher resolutions.
+
+***
+
+## **[ImagineClip](https://imagineclip.com)**
+
+Fast social-ready video generation for prompts, avatars, and stylized effects.
+
+ImagineClip turns prompts and images into shareable clips with avatar video and stylized effect workflows. It is built for creators who need quick social-ready output without wrestling a complex editing timeline. New users receive 50 free credits after registration, which makes it easy to try out before committing to a paid plan.
 
 ***
 
